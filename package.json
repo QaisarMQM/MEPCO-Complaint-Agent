@@ -1,0 +1,23 @@
+{
+  "name": "mepco-complaint-agent",
+  "version": "1.0.0",
+  "description": "Responsive complaint dashboard for MEPCO",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm start",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "complaint",
+    "dashboard",
+    "mepco",
+    "electricity"
+  ],
+  "author": "QaisarMQM",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.0.0"
+  }
+}
